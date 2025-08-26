@@ -1,0 +1,7 @@
+.Product_Container {
+  width: 90%;
+  height: 80%;
+  background-color: green;
+  margin-top: 20px;
+  gap: 10px;
+}
